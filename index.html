@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ultimate Spotify Map</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+</head>
+<body>
+  <h1>Ultimate Spotify Map</h1>
+
+  <div id="controls">
+    <label>Filter by Genre:
+      <select id="genreFilter">
+        <option value="all">All</option>
+        <option value="Pop">Pop</option>
+        <option value="Rock">Rock</option>
+        <option value="Jazz">Jazz</option>
+        <option value="HipHop">HipHop</option>
+        <option value="Electronic">Electronic</option>
+      </select>
+    </label>
+    <label>Time: 
+      <input type="date" id="dateFilter">
+    </label>
+  </div>
+
+  <div id="map"></div>
+
+  <!-- Add Song Panel -->
+  <div id="addSongPanel">
+    <input type="text" id="titleInput" placeholder="Song Title">
+    <input type="text" id="urlInput" placeholder="Spotify Embed URL">
+    <select id="genreInput">
+      <option value="Pop">Pop</option>
+      <option value="Rock">Rock</option>
+      <option value="Jazz">Jazz</option>
+      <option value="HipHop">HipHop</option>
+      <option value="Electronic">Electronic</option>
+    </select>
+    <button id="addSongBtn">Add Song at Last Click</button>
+    <p>Click on the map first to select location!</p>
+  </div>
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
